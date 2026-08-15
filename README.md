@@ -1,5 +1,5 @@
 ## Hi there 👋
-Stats/ML Major, additional in Computer Science.  
-Currently SDE Intern @ IBM.  
+Stats/ML & Computer Science @ CMU.
+Prev @ IBM.  
 Contact me at `leoyao@cmu.edu` for inquiries.  
 
